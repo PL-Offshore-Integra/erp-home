@@ -332,6 +332,10 @@ button{font-family:var(--font-sans)}
 .modulo-checks{display:flex;flex-direction:column;gap:2px;padding-left:2px}
 .modulo-check{display:flex;align-items:center;gap:var(--space-2);cursor:pointer;padding:2px 0;font:400 13px/1.45 var(--font-sans)}
 .modulo-check input{width:16px;height:16px;accent-color:var(--brand-accent);flex:0 0 auto}
+.modulo-externo{cursor:default;color:var(--text-muted)}
+.modulo-externo::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--text-muted);margin:0 5px 0 5px;flex:0 0 auto}
+.modulo-externo-link{margin-top:6px;font:500 12px/1.4 var(--font-sans);color:var(--brand-accent);text-decoration:none}
+.modulo-externo-link:hover{text-decoration:underline}
 
 .empty-state{padding:var(--space-12) var(--space-6);text-align:center}
 .empty-state-text{font:400 15px/1.55 var(--font-sans);color:var(--text-secondary)}
