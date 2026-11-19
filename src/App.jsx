@@ -28,8 +28,8 @@ const EMPRESAS = [
     color: "#009460",
     url: "https://integra.cleansea.com.ar",
     activo: true,
-    modulos: ["hsqe", "inventario", "viveres"],
-    modulosLabel: { hsqe:"HSQE", inventario:"Inventario", viveres:"Víveres" },
+    modulos: ["hsqe", "inventario", "viveres", "academy"],
+    modulosLabel: { hsqe:"HSQE", inventario:"Inventario", viveres:"Víveres", academy:"Clean Sea Academy" },
   },
   {
     id: "terramare",
