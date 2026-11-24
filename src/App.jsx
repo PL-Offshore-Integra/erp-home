@@ -40,8 +40,8 @@ const EMPRESAS = [
     color: "#235C96",
     url: "https://integra.home.terra-mare.com.ar",
     activo: true,
-    modulos: ["loading-masters", "tracker", "gastos", "sueldos"],
-    modulosLabel: { "loading-masters":"VMOS Loading Masters", tracker:"Tracker Lean", gastos:"Gastos y reembolsos", sueldos:"Calculadora de sueldos" },
+    modulos: ["loading-masters", "tracker", "gastos", "sueldos", "distributor"],
+    modulosLabel: { "loading-masters":"VMOS Loading Masters", tracker:"Tracker Lean", gastos:"Gastos y reembolsos", sueldos:"Calculadora de sueldos", distributor:"TM Distributor" },
     /* Terra Mare corre sobre su propio Supabase: los accesos a sus módulos se dan en el panel
        de Administración de su portal, no acá. En la matriz se listan sin casillas. */
     accesosEn: "https://integra.home.terra-mare.com.ar/#/admin",
